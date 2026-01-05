@@ -1,4 +1,12 @@
-## Olá!! Eu sou o Pablo Marques, desenvolvedor full stack! 😄💻
+## Olá!! Eu sou o Pablo Marques! 👋
+
+- 💻 Software Engineer 
+- 🎓 Análise e Desenvolvimento de Sistemas — Unisinos  
+- 🚀 Residente em TIC — POA
+
+---
+
+### ⚙️ Tech Stacks:
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Pablo-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -9,7 +17,9 @@
   <img align="center" alt="Pablo-Flask" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg">
 </div>
 
-##
+---
+
+### 📫 Contato:
 
 <div> 
   <a href = "mailto:eupablomarques@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
